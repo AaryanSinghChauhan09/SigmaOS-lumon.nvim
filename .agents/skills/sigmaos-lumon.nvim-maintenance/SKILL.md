@@ -1,6 +1,6 @@
 ---
 name: sigmaos-lumon.nvim-maintenance
-description: Maintain SigmaOS-lumon.nvim (sigmaos): Maintain SigmaOS-lumon.nvim implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-lumon.nvim (sigmaos): Maintain SigmaOS-lumon.nvim implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-lumon.nvim Maintenance & Parity Skill
