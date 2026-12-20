@@ -1,5 +1,6 @@
 [component]
 name = "lumon.nvim"
+description = "Neovim configuration inspired by the Lumon interface from Severance"
 id = "sigmaos-lumon.nvim"
 kind = "component"
 license = "GPL-3.0-or-later"
