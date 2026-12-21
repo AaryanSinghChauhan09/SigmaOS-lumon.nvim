@@ -1,6 +1,6 @@
 # SigmaOS-lumon.nvim Component Wiki
 
-SigmaOS SigmaOS-lumon.nvim component
+Neovim configuration inspired by the Lumon interface from Severance
 
 ## Overview
 
