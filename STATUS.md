@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Lumon Neovim component for SigmaOS
+- **Description:** Neovim configuration inspired by the Lumon interface from Severance
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `lumon.nvim` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
